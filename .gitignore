@@ -18,3 +18,4 @@ build_cat.txt
 *.jks
 *.keystore
 keystore.properties
+ihours-v*.apk
