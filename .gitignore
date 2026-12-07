@@ -1,0 +1,20 @@
+*.iml
+.gradle/
+.kotlin/
+/local.properties
+/.idea/
+.DS_Store
+/build
+/app/build
+/captures
+.externalNativeBuild
+.cxx
+
+# Build logs
+build.log
+build_cat.txt
+
+# Release signing material - never commit keystores or passwords
+*.jks
+*.keystore
+keystore.properties
